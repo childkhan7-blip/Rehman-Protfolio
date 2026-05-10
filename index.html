@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PROTFOLIO | Rehman Khan - AI Engineer Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#dae2fd",
+                    "tertiary-fixed-dim": "#00e1ab",
+                    "surface-tint": "#4cd6ff",
+                    "primary-fixed-dim": "#4cd6ff",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#7000ff",
+                    "outline-variant": "#3c494e",
+                    "surface-container-low": "#131b2e",
+                    "surface-container-high": "#222a3d",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-lowest": "#060e20",
+                    "secondary-fixed-dim": "#d1bcff",
+                    "on-primary-container": "#00566a",
+                    "on-secondary": "#3c0090",
+                    "background": "#0b1326",
+                    "on-tertiary-fixed": "#002116",
+                    "tertiary-fixed": "#36ffc4",
+                    "on-primary-fixed": "#001f28",
+                    "primary-fixed": "#b7eaff",
+                    "on-surface": "#dae2fd",
+                    "secondary-fixed": "#e9ddff",
+                    "primary-container": "#00d1ff",
+                    "on-tertiary": "#003828",
+                    "surface-dim": "#0b1326",
+                    "surface-bright": "#31394d",
+                    "on-primary-fixed-variant": "#004e60",
+                    "on-tertiary-container": "#005a42",
+                    "secondary": "#d1bcff",
+                    "primary": "#a4e6ff",
+                    "on-surface-variant": "#bbc9cf",
+                    "surface-variant": "#2d3449",
+                    "error-container": "#93000a",
+                    "surface-container-highest": "#2d3449",
+                    "on-background": "#dae2fd",
+                    "on-secondary-container": "#ddcdff",
+                    "outline": "#859399",
+                    "surface": "#0b1326",
+                    "on-secondary-fixed-variant": "#5700c9",
+                    "inverse-primary": "#00677f",
+                    "surface-container": "#171f33",
+                    "on-secondary-fixed": "#23005b",
+                    "on-tertiary-fixed-variant": "#00513c",
+                    "inverse-on-surface": "#283044",
+                    "tertiary": "#00f9be",
+                    "on-primary": "#003543",
+                    "on-error": "#690005",
+                    "tertiary-container": "#00daa5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "xl": "64px",
+                    "lg": "32px",
+                    "md": "16px",
+                    "container-max": "1200px",
+                    "gutter": "24px",
+                    "sm": "8px",
+                    "2xl": "128px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "body-base": ["Inter"],
+                    "code-md": ["JetBrains Mono"],
+                    "headline-md": ["Space Grotesk"],
+                    "label-caps": ["JetBrains Mono"],
+                    "display-xl": ["Space Grotesk"],
+                    "headline-lg": ["Space Grotesk"],
+                    "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "body-base": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "code-md": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-xl": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background: radial-gradient(circle at 50% 50%, #131b2e 0%, #060e20 100%);
+            overflow-x: hidden;
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+            box-shadow: 0 20px 50px rgba(0, 209, 255, 0.1);
+        }
+        .neural-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-image: radial-gradient(circle at 2px 2px, rgba(0, 209, 255, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 30px rgba(0, 209, 255, 0.6);
+            transform: scale(1.02);
+        }
+        .luminous-border {
+            border: 1px solid;
+            border-image-source: linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0.05) 100%);
+            border-image-slice: 1;
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, transparent, #a4e6ff, #00f9be, transparent);
+        }
+        .neon-glow-primary {
+            box-shadow: 0 0 20px rgba(164, 230, 255, 0.3);
+        }
+        .neon-glow-tertiary {
+            box-shadow: 0 0 20px rgba(0, 249, 190, 0.3);
+        }
+    </style>
+</head>
+<body class="font-body-base text-on-surface">
+<div class="neural-background"></div>
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-white/20 transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-lg py-md max-w-container-max mx-auto">
+<div class="font-display-xl text-headline-md tracking-tighter text-primary-fixed dark:text-primary-fixed-dim">Protfolio</div>
+<nav class="hidden md:flex gap-lg items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-body-base px-sm py-xs" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-body-base px-sm py-xs" href="#about">About Me</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-body-base px-sm py-xs" href="#vision">AI Vision</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-body-base px-sm py-xs" href="#experience">Experience</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-md text-body-base px-sm py-xs" href="#contact">Contact</a>
+</nav>
+<a class="bg-primary text-on-primary font-headline-md text-body-base px-lg py-sm rounded-lg glow-hover transition-all duration-300" href="https://wa.me/923201802092">Get in Touch</a>
+</div>
+</header>
+<main class="pt-2xl">
+<!-- 1. Hero Section -->
+<section class="relative min-h-[90vh] flex items-center justify-center px-gutter overflow-hidden" data-aos="fade-up">
+<div class="max-w-container-max w-full grid grid-cols-1 md:grid-cols-2 gap-xl items-center relative z-10">
+<div class="space-y-lg">
+<div class="inline-flex items-center gap-sm px-md py-xs rounded-full bg-primary-container/10 border border-primary/30 text-primary-container">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<span class="font-label-caps text-label-caps tracking-widest">ADVANCED AI ARCHITECT</span>
+</div>
+<h1 class="font-display-xl text-display-xl leading-none">Engineering the <span class="text-primary-fixed-dim">Future</span> of AI</h1>
+<p class="font-headline-md text-headline-md text-on-surface-variant max-w-xl">
+                        I am <span class="text-primary font-bold">Rehman Khan</span>. Architecting high-stakes neural simulations and intelligent systems through quantum-inspired engineering.
+                    </p>
+<div class="flex gap-md pt-md">
+<a class="bg-gradient-to-r from-primary to-secondary text-on-primary px-xl py-md rounded-xl font-headline-md text-body-base glow-hover transition-all flex items-center gap-sm" href="#experience">
+                            View My Work
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<button class="glass-panel text-primary px-xl py-md rounded-xl font-headline-md text-body-base border border-primary/20 hover:bg-primary/10 transition-all">
+                            Download CV
+                        </button>
+</div>
+</div>
+<div class="relative flex justify-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary/30 to-tertiary/30 rounded-[2rem] blur-2xl opacity-50 group-hover:opacity-80 transition-opacity"></div>
+<div class="glass-panel p-md rounded-[2.5rem] relative z-20 overflow-hidden transform hover:scale-105 transition-transform duration-500">
+<img alt="Rehman Khan AI Engineer" class="w-full max-w-[450px] aspect-[4/5] object-cover rounded-[2rem] aos-init aos-animate" data-aos="zoom-in" src=https://i.postimg.cc/v8WtY1vV/Whats-App-Image-2026-05-08-at-12-34-20-AM.jpg
+<div class="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent flex items-end p-lg">
+<div class="text-on-surface">
+<p class="font-label-caps text-label-caps opacity-70">CURRENT LOCATION</p>
+<p class="font-headline-md text-body-base">Quetta, Tech Hub</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+<!-- 2. About Me Section -->
+<section class="py-2xl px-gutter relative" data-aos="fade-up" id="about">
+<div class="max-w-container-max mx-auto space-y-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg items-center">
+<div class="md:col-span-7 space-y-md">
+<div class="inline-flex items-center gap-sm px-md py-xs rounded-full glass-panel text-tertiary-fixed-dim font-label-caps text-label-caps border border-tertiary/20">
+<span class="material-symbols-outlined text-[14px]">engineering</span>
+                            PRE-ENGINEERING STUDENT
+                        </div>
+<h2 class="font-display-xl text-headline-lg text-primary-fixed leading-tight">Rehman Khan: <br/><span class="text-on-surface">Architecting the Future.</span></h2>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-xl">
+                            Bridging the gap between raw physics and digital intelligence. As a pre-engineering specialist, I analyze the friction between industrial progress and environmental equilibrium. My journey started with a fascination for thermodynamics and structural integrity, applying these core principles to build robust neural architectures.
+                        </p>
+</div>
+<div class="md:col-span-5">
+<div class="glass-panel p-xl rounded-2xl border-primary/10 space-y-md h-full flex flex-col justify-center">
+<h3 class="font-headline-md text-headline-md text-primary flex items-center gap-sm">
+<span class="material-symbols-outlined">eco</span>
+                                Environmental Monitoring
+                            </h3>
+<p class="font-body-base text-body-sm text-on-surface-variant">
+                                Developing sensory networks that leverage AI to predict ecological shifts. Integrating hardware sensors with deep learning to achieve real-time visibility into local climate patterns through "Symbiotic Tech".
+                            </p>
+<div class="flex flex-wrap gap-sm pt-sm">
+<span class="px-md py-xs rounded glass-panel font-code-md text-label-caps text-tertiary">Real-time Telemetry</span>
+<span class="px-md py-xs rounded glass-panel font-code-md text-label-caps text-tertiary">ML Regression</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Technology vs Nature Card -->
+<div class="glass-panel p-xl rounded-[2.5rem] border-tertiary/10 relative overflow-hidden h-[300px]">
+<div class="absolute inset-0 z-0 opacity-20">
+<img alt="Abstract Tech" class="w-full h-full object-cover" data-aos="zoom-in" src=https://i.postimg.cc/D0KQQF7z/Whats-App-Image-2026-05-07-at-10-31-16-PM.jpg
+</div>
+<div class="relative z-10 h-full flex flex-col justify-end space-y-md">
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Technology vs Nature Impact</h3>
+<p class="font-body-base text-body-base text-on-surface-variant max-w-3xl">
+                            A critical exploration of how industrial expansion impacts biodiversity. Creating systems that serve human progress while actively restoring or protecting natural habitats through automated reforestation and carbon tracking.
+                        </p>
+<div class="flex items-center gap-md">
+<div class="h-[1px] flex-1 bg-gradient-to-r from-tertiary to-transparent"></div>
+<span class="font-code-md text-tertiary text-label-caps">SYSTEM STATUS: HARMONIZED</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Technical Ecosystem Section -->
+<section class="py-2xl px-gutter relative" data-aos="fade-up">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row gap-xl items-center">
+<div class="w-full md:w-1/2 order-2 md:order-1">
+<div class="glass-panel rounded-[2rem] p-lg relative overflow-hidden group">
+<img alt="Professional Vision" class="w-full h-auto rounded-xl grayscale group-hover:grayscale-0 transition-all duration-700" data-aos="zoom-in" src=https://i.postimg.cc/6QX9Nm6M/Whats-App-Image-2026-05-08-at-12-34-30-AM.jpg
+<div class="absolute inset-0 border-2 border-primary/10 rounded-xl pointer-events-none"></div>
+</div>
+</div>
+<div class="w-full md:w-1/2 order-1 md:order-2 space-y-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary-fixed">Technical Ecosystem</h2>
+<p class="text-on-surface-variant font-body-base text-body-base mb-xl">
+                            A multidimensional toolkit optimized for building scalable, high-performance artificial intelligence solutions.
+                        </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<div class="glass-panel p-md rounded-xl border-l-4 border-primary">
+<div class="flex items-center gap-sm mb-xs">
+<span class="material-symbols-outlined text-primary">terminal</span>
+<h4 class="font-headline-md text-body-base font-bold">Python</h4> 
+</div>
+<p class="text-on-surface-variant text-body-sm font-body-sm">Intermediate Proficiency. Advanced Scripting &amp; Automation.</p>
+<span class="font-display-xl text-headline-lg text-primary">80%</span>
+<div class="mt-md bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[75%] shadow-[0_0_10px_rgba(164,230,255,0.8)]"></div>
+</div>
+</div>
+<div class="glass-panel p-md rounded-xl border-l-4 border-tertiary">
+<div class="flex items-center gap-sm mb-xs">
+<span class="material-symbols-outlined text-tertiary">dashboard</span>
+<h4 class="font-headline-md text-body-base font-bold">Streamlit</h4>
+</div>
+<p class="text-on-surface-variant text-body-sm font-body-sm">Rapid AI App Prototyping &amp; Dynamic Dashboards.</p>
+<span class="font-display-xl text-headline-lg text-primary">70%</span>
+<div class="mt-md bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[85%] shadow-[0_0_10px_rgba(0,249,190,0.8)]"></div>
+</div>
+</div>
+<div class="glass-panel p-md rounded-xl border-l-4 border-primary">
+<div class="flex items-center gap-sm mb-xs">
+<span class="material-symbols-outlined text-primary">account_tree</span>
+<h4 class="font-headline-md text-body-base font-bold">DSA</h4>
+</div>
+<p class="text-on-surface-variant text-body-sm font-body-sm">Data Structures &amp; Algorithms. Algorithmic Optimization.</p>
+<span class="font-display-xl text-headline-lg text-primary">70%</span>
+<div class="mt-md bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[70%] shadow-[0_0_10px_rgba(164,230,255,0.8)]"></div>
+</div>
+</div>
+<div class="glass-panel p-md rounded-xl border-l-4 border-tertiary">
+<div class="flex items-center gap-sm mb-xs">
+<span class="material-symbols-outlined text-tertiary">functions</span>
+<h4 class="font-headline-md text-body-base font-bold">Math Foundations</h4>
+</div>
+<p class="text-on-surface-variant text-body-sm font-body-sm">Linear Algebra, Calculus &amp; Probabilistic Models.</p>
+<span class="font-display-xl text-headline-lg text-primary">80%</span>
+<div class="mt-md bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[90%] shadow-[0_0_10px_rgba(0,249,190,0.8)]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. AI Vision Section -->
+<section class="py-2xl px-gutter relative overflow-hidden" data-aos="fade-up" id="vision">
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="text-center mb-2xl">
+<h2 class="font-headline-lg text-headline-lg text-primary-fixed">Neural Engineering Pillars</h2>
+<p class="text-on-surface-variant font-body-base mt-md">Architecting the roadmap to Synthetix Intelligence through multi-dimensional computational logic.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg mb-2xl">
+<div class="md:col-span-8 glass-panel p-xl rounded-[2rem] flex flex-col justify-end min-h-[350px] relative overflow-hidden" data-aos="zoom-in">
+<div class="absolute top-0 right-0 p-lg opacity-10">
+<span class="material-symbols-outlined text-[120px] text-primary">hub</span>
+</div>
+<div class="relative z-10">
+<span class="font-label-caps text-tertiary-fixed text-label-caps mb-sm block">PHASE 01</span>
+<h3 class="font-headline-lg text-headline-md mb-md">Deep Learning &amp; Neural Synthesis</h3>
+<p class="text-on-surface-variant text-body-base max-w-md">Mastering backpropagation, transformer architectures, and latent space navigation. Building the foundation of modern cognitive systems.</p>
+<div class="flex gap-sm mt-lg">
+<span class="px-md py-xs glass-panel rounded-full font-code-md text-code-md text-primary">PyTorch</span>
+<span class="px-md py-xs glass-panel rounded-full font-code-md text-code-md text-primary">Transformers</span>
+<span class="px-md py-xs glass-panel rounded-full font-code-md text-code-md text-primary">CUDA</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 glass-panel p-xl rounded-[2rem] flex flex-col justify-center text-center border-tertiary/20" data-aos="zoom-in">
+<span class="material-symbols-outlined text-tertiary text-[64px] mb-md mx-auto">query_stats</span>
+<h3 class="font-headline-md text-headline-md mb-md">Stochastic Logic</h3>
+<p class="text-on-surface-variant text-body-sm">Leveraging Bayesian frameworks to manage uncertainty in high-dimensional datasets.</p>
+</div>
+</div>
+<!-- Engineering Trajectory Roadmap -->
+<div class="text-center mb-2xl" data-aos="fade-up">
+<h2 class="font-display-xl text-headline-lg mb-md">The Engineering Trajectory</h2>
+<div class="w-24 h-1 bg-gradient-to-r from-primary to-transparent mx-auto"></div>
+</div>
+<div class="relative max-w-4xl mx-auto" data-aos="fade-up">
+<div class="absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-tertiary to-transparent hidden md:block"></div>
+<div class="space-y-xl">
+<div class="flex flex-col md:flex-row items-center gap-xl">
+<div class="flex-1 md:text-right hidden md:block">
+<h4 class="font-headline-md text-primary">Mathematical Foundation</h4>
+</div>
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center neon-glow-primary z-10 shrink-0">
+<span class="material-symbols-outlined text-on-primary">functions</span>
+</div>
+<div class="flex-1">
+<div class="glass-panel p-lg rounded-2xl">
+<h4 class="md:hidden font-headline-md text-primary mb-sm">I. Mathematical Foundation</h4>
+<p class="text-on-surface-variant text-body-sm">Linear algebra, calculus, and probability theory. The silent gears behind every neural update.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row-reverse items-center gap-xl">
+<div class="flex-1 md:text-left hidden md:block">
+<h4 class="font-headline-md text-tertiary">Architectural Design</h4>
+</div>
+<div class="w-12 h-12 rounded-full bg-tertiary flex items-center justify-center neon-glow-tertiary z-10 shrink-0">
+<span class="material-symbols-outlined text-on-tertiary">architecture</span>
+</div>
+<div class="flex-1">
+<div class="glass-panel p-lg rounded-2xl md:text-right">
+<h4 class="md:hidden font-headline-md text-tertiary mb-sm">II. Architectural Design</h4>
+<p class="text-on-surface-variant text-body-sm">Designing CNNs, RNNs, and Attention mechanisms. Constructing the scaffolding of artificial thought.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. 3-Year Evolution Section -->
+<section class="py-2xl px-gutter bg-surface-container-low/30 relative overflow-hidden" data-aos="fade-up" id="experience">
+<div class="max-w-container-max mx-auto relative z-10">
+<header class="mb-2xl text-center">
+<div class="inline-flex items-center gap-sm px-md py-xs glass-panel rounded-full mb-md luminous-border">
+<span class="material-symbols-outlined text-tertiary text-sm">deployed_code</span>
+<span class="font-label-caps text-tertiary uppercase tracking-widest">Chronicle of Innovation</span>
+</div>
+<h2 class="font-display-xl text-headline-lg text-primary">THE 3-YEAR EVOLUTION.</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto mt-md">From foundational structural engineering to cutting-edge AI synthesis.</p>
+</header>
+<div class="relative" data-aos="fade-up">
+<div class="absolute left-md md:left-1/2 top-0 bottom-0 w-[2px] timeline-line transform md:-translate-x-1/2"></div>
+<div class="space-y-2xl">
+<!-- Year 1 -->
+<div class="relative flex flex-col md:flex-row items-center md:justify-between w-full">
+<div class="md:w-[45%] order-2 md:order-1">
+<div class="glass-panel p-xl rounded-xl luminous-border">
+<span class="font-label-caps text-primary text-xs mb-sm block">YEAR 01 — 2022</span>
+<h3 class="font-headline-lg text-headline-md mb-md">Foundational Engineering</h3>
+<p class="text-on-surface-variant">Mastering the logic of structural systems and computational thinking. Focused on building the mental models for high-stakes problem solving.</p>
+<div class="flex flex-wrap gap-sm mt-md">
+<span class="font-code-md text-body-sm px-sm py-1 glass-panel rounded-lg text-primary">Logic Systems</span>
+<span class="font-code-md text-body-sm px-sm py-1 glass-panel rounded-lg text-primary">Math Models</span>
+</div>
+</div>
+</div>
+<div class="absolute left-md md:left-1/2 w-8 h-8 glass-panel rounded-full border-2 border-primary flex items-center justify-center transform -translate-x-1/2 z-20 neon-glow-primary">
+<div class="w-3 h-3 bg-primary rounded-full"></div>
+</div>
+<div class="md:w-[45%] order-1 md:order-2"></div>
+</div>
+<!-- Year 2: Python Password Generator -->
+<div class="relative flex flex-col md:flex-row items-center md:justify-between w-full">
+<div class="md:w-[45%] order-1 md:order-1"></div>
+<div class="absolute left-md md:left-1/2 w-8 h-8 glass-panel rounded-full border-2 border-tertiary flex items-center justify-center transform -translate-x-1/2 z-20 neon-glow-tertiary">
+<div class="w-3 h-3 bg-tertiary rounded-full"></div>
+</div>
+<div class="md:w-[45%] order-2 md:order-2">
+<div class="glass-panel p-xl rounded-xl luminous-border">
+<span class="font-label-caps text-tertiary text-xs mb-sm block">YEAR 02 — 2023</span>
+<h3 class="font-headline-lg text-headline-md mb-md">Python Logic &amp; Deployment</h3>
+<div class="bg-surface-container-high/50 p-lg rounded-lg border border-tertiary/20">
+<div class="flex items-center gap-md mb-sm">
+<span class="material-symbols-outlined text-tertiary">lock</span>
+<h4 class="font-headline-md text-body-base text-tertiary">Python Password Generator</h4>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-md">A sophisticated tool employing cryptographically secure CSPRNG for enterprise-grade entropy.</p>
+<div class="flex gap-sm">
+<span class="font-code-md text-xs px-2 py-1 glass-panel text-tertiary rounded">Python 3.x</span>
+<span class="font-code-md text-xs px-2 py-1 glass-panel text-tertiary rounded">Secrets Lib</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Year 3 -->
+<div class="relative flex flex-col md:flex-row items-center md:justify-between w-full">
+<div class="md:w-[45%] order-2 md:order-1">
+<div class="glass-panel p-xl rounded-xl luminous-border">
+<span class="font-label-caps text-primary text-xs mb-sm block">YEAR 03 — 2024 (CURRENT)</span>
+<h3 class="font-headline-lg text-headline-md mb-md">Protfolio &amp; Deep Learning</h3>
+<p class="text-on-surface-variant">Specializing in LLM orchestration and neural architectures. Transforming raw data into intelligent, predictive agents.</p>
+<div class="grid grid-cols-2 gap-md mt-md">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-sm">psychology</span>
+<span class="text-body-sm">Neural Nets</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-sm">memory</span>
+<span class="text-body-sm">GPU Compute</span>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute left-md md:left-1/2 w-8 h-8 glass-panel rounded-full border-2 border-primary flex items-center justify-center transform -translate-x-1/2 z-20 neon-glow-primary">
+<div class="w-3 h-3 bg-primary rounded-full"></div>
+</div>
+<div class="md:w-[45%] order-1 md:order-2"></div>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="mt-2xl grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="glass-panel p-lg rounded-xl luminous-border flex flex-col justify-center items-center text-center">
+<span class="font-display-xl text-headline-lg text-primary">3+</span>
+<span class="font-label-caps text-on-surface-variant">Months Experience</span>
+</div>
+<div class="glass-panel p-lg rounded-xl luminous-border flex flex-col justify-center items-center text-center">
+<span class="font-display-xl text-headline-lg text-tertiary">150+</span>
+<span class="font-label-caps text-on-surface-variant">Secure Keys Generated</span>
+</div>
+<div class="glass-panel p-lg rounded-xl luminous-border flex flex-col justify-center items-center text-center">
+<span class="font-display-xl text-headline-lg text-primary">1.2M</span>
+<span class="font-label-caps text-on-surface-variant">Tokens Processed</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Contact Section -->
+<section class="py-2xl px-gutter relative" data-aos="fade-up" id="contact">
+<div class="max-w-container-max mx-auto">
+<div class="glass-panel p-2xl rounded-[3rem] border-primary/30 relative overflow-hidden text-center">
+<div class="relative z-10 max-w-2xl mx-auto space-y-md">
+<span class="font-label-caps text-primary tracking-widest uppercase">System Ready</span>
+<h2 class="font-display-xl text-headline-lg">Join the Simulation</h2>
+<p class="text-on-surface-variant text-body-base">Are you ready to collaborate on the next generation of AI-driven platforms? Let's discuss how we can engineer your future-proof infrastructure.</p>
+<div class="flex flex-col gap-md items-center justify-center">
+
+    <div class="flex flex-row gap-md flex-wrap justify-center">
+        <a class="px-2xl py-md bg-primary text-on-primary font-headline-md rounded-xl hover:scale-105 transition-all shadow-[0_0_40px_rgba(0,209,255,0.4)]" href="https://wa.me/923201802092">WhatsApp Me</a>
+        
+        <a class="px-2xl py-md glass-panel text-primary font-headline-md rounded-xl border-primary/20 hover:bg-primary/10 transition-all" href="tel:03201802092">03201802092</a>
+    </div>
+
+    <a class="px-2xl py-md glass-panel text-primary font-headline-md rounded-xl border-primary/20 hover:bg-primary/10 transition-all w-full max-w-md text-center" 
+   href="https://mail.google.com/mail/?view=cm&fs=1&to=rehmankhan8321539@gmail.com&su=Portfolio%20Inquiry" 
+   target="_blank">
+   rehmankhan8321539@gmail.com
+</a>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl bg-surface-container-lowest backdrop-blur-md border-t border-white/10 mt-2xl" data-aos="fade-up">
+<div class="flex flex-col md:flex-row justify-between items-center px-lg max-w-container-max mx-auto gap-md">
+<div class="font-label-caps text-label-caps text-primary-container">Protfolio // REHMAN KHAN</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+                © 2024 AI Engineering Portfolio. All rights reserved.
+            </div>
+<div class="flex gap-lg">
+<a class="text-tertiary font-bold hover:text-primary-fixed-dim transition-all" href="https://wa.me/923201802092">WhatsApp</a>
+<a class="text-tertiary font-bold hover:text-primary-fixed-dim transition-all"href="tel:03201802092">03201802092</a>
+<a class="text-on-surface-variant hover:text-primary-fixed-dim transition-all" href="https://mail.google.com/mail/?view=cm&fs=1&to=rehmankhan8321539@gmail.com&su=Portfolio%20Inquiry">rehmankhan8321539@gmail.com</a>
+</div>
+</div>
+</footer>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 100
+      });
+    </script>
+</body></html>
